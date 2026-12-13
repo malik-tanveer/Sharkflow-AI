@@ -1,0 +1,2166 @@
+{
+  "name": "Sofotonic AI SharkFlow",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Sofotonic AI SharkFlow - Pitch Your Startup",
+        "formDescription": "Enter your idea. Only Name and Pitch are required. The AI sharks will judge it and email you the decision.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Name",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Email",
+              "fieldType": "email",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Pitch",
+              "fieldType": "textarea",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Category"
+            },
+            {
+              "fieldLabel": "Stage",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Idea"
+                  },
+                  {
+                    "option": "MVP"
+                  },
+                  {
+                    "option": "Early Traction"
+                  },
+                  {
+                    "option": "Growth"
+                  },
+                  {
+                    "option": "Other"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Problem",
+              "fieldType": "textarea"
+            },
+            {
+              "fieldLabel": "Solution",
+              "fieldType": "textarea"
+            },
+            {
+              "fieldLabel": "Ask (PKR)",
+              "fieldType": "number",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Equity (%)",
+              "fieldType": "number",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {
+          "buttonLabel": "Pitch to the Sharks",
+          "path": "sharkflow-pitch",
+          "respondWithOptions": {
+            "values": {
+              "formSubmittedText": "Thanks! Your idea is with the sharks. The decision will be emailed and posted shortly."
+            }
+          }
+        }
+      },
+      "id": "b41f4a22-1f36-438d-b4b1-0c5ca4737722",
+      "name": "Startup Submission",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.5,
+      "position": [
+        -496,
+        -96
+      ],
+      "webhookId": "315a8db8-11c9-470b-bc75-36359ae7eecf"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1OEL3pzSjX9blU1NKThPKlFBy1-uTUbF0_foQxQBfwPo",
+          "mode": "list",
+          "cachedResultName": "Sofotonic SharkFlow AI",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1OEL3pzSjX9blU1NKThPKlFBy1-uTUbF0_foQxQBfwPo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 515858139,
+          "mode": "list",
+          "cachedResultName": "Appending Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1OEL3pzSjX9blU1NKThPKlFBy1-uTUbF0_foQxQBfwPo/edit#gid=515858139"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [
+            "A"
+          ],
+          "schema": [
+            {
+              "id": "A",
+              "displayName": "A",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "submittedAt",
+              "displayName": "submittedAt",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "formMode",
+              "displayName": "formMode",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Pitch",
+              "displayName": "Pitch",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Category",
+              "displayName": "Category",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Stage",
+              "displayName": "Stage",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Problem",
+              "displayName": "Problem",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Solution",
+              "displayName": "Solution",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Ask (PKR)",
+              "displayName": "Ask (PKR)",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Equity (%)",
+              "displayName": "Equity (%)",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "5d1a6c3e-8a52-4a8e-9e0f-7a0c2f1b9d11",
+      "name": "Save Idea to Sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -240,
+        304
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "9OgKhgb3e00rekKF",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const trig = $('Startup Submission').item.json;\nconst first = $input.item.json || {};\nconst NL = String.fromCharCode(10);\nconst get = (k) => { const v = trig[k]; return (v === undefined || v === null) ? '' : String(v).trim(); };\nconst num = (k) => { const s = get(k).replace(/PKR/gi, '').replace(/,/g, '').replace(/%/g, '').replace(/ /g, ''); if (s === '') return null; const n = Number(s); return Number.isFinite(n) ? n : NaN; };\nconst fields = ['Name','Category','Stage','Pitch','Problem','Solution','Ask (PKR)','Equity (%)'];\nconst required = ['Name','Pitch'];\nconst numeric = ['Ask (PKR)','Equity (%)'];\nconst errors = [];\nrequired.forEach(k => { if (get(k) === '') errors.push('Missing required field: ' + k); });\nconst stages = ['idea','mvp','early traction','growth'];\nif (get('Stage') !== '' && !stages.includes(get('Stage').toLowerCase())) errors.push('Invalid Stage: ' + get('Stage'));\nnumeric.forEach(k => { if (Number.isNaN(num(k))) errors.push('Non-numeric value in ' + k); });\nconst eq = num('Equity (%)');\nif (eq !== null && !Number.isNaN(eq) && (eq < 0 || eq > 100)) errors.push('Equity (%) must be between 0 and 100');\nconst myRow = trig.submittedAt || '';\nconst duplicate = false;\nconst startup = {};\nfields.forEach(k => { startup[k] = get(k) === '' ? null : get(k); });\nconst brief = fields.map(k => k + ': ' + (get(k) === '' ? 'NOT PROVIDED' : get(k))).join(NL);\nlet status = 'VALID';\nif (duplicate) status = 'DUPLICATE';\nelse if (errors.length > 0) status = 'INVALID INPUT';\nreturn { json: { rowNumber: myRow, projectId: 'P-' + myRow, businessName: get('Name'), startup: startup, startupBrief: brief, validationErrors: errors, validationStatus: status, validationDetail: duplicate ? ('Duplicate Name - first seen on row ' + first.row_number) : errors.join('; '), canProceed: !duplicate && errors.length === 0 } };"
+      },
+      "id": "0ca29f6b-b035-4baa-b5c2-c634f45bdc04",
+      "name": "Validate and Normalize",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        16,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.canProceed }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              },
+              "rightValue": "",
+              "id": "c49ab75f-b352-49d6-afeb-0108c4e79137"
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "cf9ec621-78d5-4900-baf6-7f6190d7b7b7",
+      "name": "Is Valid and Unique?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Evaluate this startup submission as an investor.\n\n{{ $json.startupBrief }}",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "You are an experienced startup investor and financial analyst. Evaluate: business potential, revenue model, funding requirement, financial sustainability, market opportunity, growth potential, whether the funding amount is justified, equity expectations, and investment risks.\nReturn: fundingScore (0-100), recommendedFundingAmountPKR, suggested equity range (min/max percent), investorReasoning, financialConcerns, investorRoast (constructive and humorous), improvementSuggestions, dataGaps (missing information that limited your analysis).\nSTRICT RULES: Fields marked NOT PROVIDED are unknown - never invent revenue, expenses, valuation, user counts or any other figures. If financial data is too thin to responsibly estimate an amount, set amountEstimable=false and recommendedFundingAmountPKR=0 and set suggested equity min/max to 0. Any figure you generate is an ESTIMATE, not an actual figure or commitment; say so in estimateDisclaimer. Do not fabricate market statistics. Score conservatively when data is missing."
+        }
+      },
+      "id": "59497425-8bef-4e65-82ef-2c10e4c0535f",
+      "name": "Funding and Investor Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        464,
+        -704
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "model": "openai/gpt-oss-120b",
+        "options": {
+          "temperature": 0.4
+        }
+      },
+      "id": "e708e8ee-0950-4e2f-b92b-9fed3f7eeb56",
+      "name": "Funding Agent Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+      "typeVersion": 1,
+      "position": [
+        480,
+        -464
+      ],
+      "credentials": {
+        "groqApi": {
+          "id": "Z64f8qmAER42JWHk",
+          "name": "Groq account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\"fundingScore\":65,\"recommendedFundingAmountPKR\":5000000,\"amountEstimable\":true,\"suggestedEquityMinPercent\":8,\"suggestedEquityMaxPercent\":12,\"investorReasoning\":\"text\",\"financialConcerns\":[\"text\"],\"investorRoast\":\"text\",\"improvementSuggestions\":[\"text\"],\"dataGaps\":[\"text\"],\"estimateDisclaimer\":\"text\"}"
+      },
+      "id": "12419359-c7f3-42d3-9f42-ecccbdf9232f",
+      "name": "Funding Output Parser",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        608,
+        -464
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "f1",
+              "name": "fundingResult",
+              "value": "={{ $json.output ? JSON.stringify($json.output) : \"\" }}",
+              "type": "string"
+            },
+            {
+              "id": "f2",
+              "name": "fundingError",
+              "value": "={{ $json.error ? String($json.error) : \"\" }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "f3d68f9c-2c87-43e0-a1b0-0472bdcb671d",
+      "name": "Tag Funding Result",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        816,
+        -592
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Evaluate this startup submission technically.\n\n{{ $json.startupBrief }}",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "You are a Senior Software Architect and Technical Evaluator. Evaluate: technical feasibility, technology stack, system architecture, scalability, security, development complexity, technical uniqueness, and estimated development challenges.\nReturn: technicalScore (0-100), architectureAssessment, technicalStrengths, technicalWeaknesses, scalabilityConcerns, developerRoast (constructive and humorous), technicalImprovements, criticalRisk (true only for a serious technical, security or legal-compliance blocker), dataGaps.\nSTRICT RULES: Judge the project against its actual requirements. Do not recommend unnecessary technologies or over-engineering. If the tech stack or description is NOT PROVIDED, say so, list it in dataGaps and score conservatively - do not invent an architecture."
+        }
+      },
+      "id": "7c9cbc26-a4be-4595-9e88-4a527819208d",
+      "name": "Senior Developer Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        464,
+        -304
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "model": "openai/gpt-oss-120b",
+        "options": {
+          "temperature": 0.4
+        }
+      },
+      "id": "14d279e7-faad-4e0c-a47f-9f5cf8398494",
+      "name": "Developer Agent Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+      "typeVersion": 1,
+      "position": [
+        480,
+        -64
+      ],
+      "credentials": {
+        "groqApi": {
+          "id": "Z64f8qmAER42JWHk",
+          "name": "Groq account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\"technicalScore\":70,\"architectureAssessment\":\"text\",\"technicalStrengths\":[\"text\"],\"technicalWeaknesses\":[\"text\"],\"scalabilityConcerns\":[\"text\"],\"developerRoast\":\"text\",\"technicalImprovements\":[\"text\"],\"criticalRisk\":false,\"dataGaps\":[\"text\"]}"
+      },
+      "id": "0167e1c3-d8f9-4057-8f46-f8860d4a9da1",
+      "name": "Developer Output Parser",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        608,
+        -64
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "t1",
+              "name": "technicalResult",
+              "value": "={{ $json.output ? JSON.stringify($json.output) : \"\" }}",
+              "type": "string"
+            },
+            {
+              "id": "t2",
+              "name": "technicalError",
+              "value": "={{ $json.error ? String($json.error) : \"\" }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "0aa8040a-f425-458a-8303-28a28d57b12f",
+      "name": "Tag Technical Result",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        816,
+        -192
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Evaluate this startup submission from a marketing and market research perspective.\n\n{{ $json.startupBrief }}",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "You are a Senior Marketing Strategist and Market Research Analyst. Evaluate: problem-solution fit, target audience, market demand, competitor positioning, customer acquisition strategy, brand positioning, revenue opportunities, and product-market fit.\nReturn: marketingScore (0-100), marketPotential, targetAudienceAnalysis, competitorAnalysis, marketingStrategy, marketRisks, marketingRoast (constructive and humorous), growthSuggestions, criticalRisk (true only for a serious market or legal blocker), dataGaps.\nSTRICT RULES: Never fabricate market research statistics, market sizes or competitor facts. Only discuss competitors that were provided; for others speak in general, clearly-qualified terms. Mark missing information as a data gap and score conservatively."
+        }
+      },
+      "id": "76408047-c1c7-4a4e-a2d1-1f89224da2ef",
+      "name": "Marketing and Market Research Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        464,
+        96
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "model": "openai/gpt-oss-120b",
+        "options": {
+          "temperature": 0.4
+        }
+      },
+      "id": "b1ba592d-4d0f-4450-bf36-8acccfaefb3a",
+      "name": "Marketing Agent Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+      "typeVersion": 1,
+      "position": [
+        480,
+        336
+      ],
+      "credentials": {
+        "groqApi": {
+          "id": "Z64f8qmAER42JWHk",
+          "name": "Groq account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\"marketingScore\":60,\"marketPotential\":\"text\",\"targetAudienceAnalysis\":\"text\",\"competitorAnalysis\":\"text\",\"marketingStrategy\":\"text\",\"marketRisks\":[\"text\"],\"marketingRoast\":\"text\",\"growthSuggestions\":[\"text\"],\"criticalRisk\":false,\"dataGaps\":[\"text\"]}"
+      },
+      "id": "a4ca248b-fd41-47d5-903b-e40e674b9d30",
+      "name": "Marketing Output Parser",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        608,
+        336
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "m1",
+              "name": "marketingResult",
+              "value": "={{ $json.output ? JSON.stringify($json.output) : \"\" }}",
+              "type": "string"
+            },
+            {
+              "id": "m2",
+              "name": "marketingError",
+              "value": "={{ $json.error ? String($json.error) : \"\" }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "f8684c1e-aa24-4041-88b5-932de0719716",
+      "name": "Tag Marketing Result",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        816,
+        208
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1OEL3pzSjX9blU1NKThPKlFBy1-uTUbF0_foQxQBfwPo",
+          "mode": "list",
+          "cachedResultName": "Sofotonic SharkFlow AI",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1OEL3pzSjX9blU1NKThPKlFBy1-uTUbF0_foQxQBfwPo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 270882684,
+          "mode": "list",
+          "cachedResultName": "Marks Invalid Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1OEL3pzSjX9blU1NKThPKlFBy1-uTUbF0_foQxQBfwPo/edit#gid=270882684"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "3a5f63d6-4e2c-4b73-b718-891081d26c2f",
+      "name": "Mark Invalid or Duplicate Row",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        528,
+        496
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "9OgKhgb3e00rekKF",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "id": "0df1831b-c67d-4cdc-9be7-e76a01cf17a9",
+      "name": "Workflow Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        -496,
+        832
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "e1",
+              "name": "message",
+              "type": "string",
+              "value": "=SOFOTONIC AI SHARKFLOW - WORKFLOW ERROR\n\nWorkflow: {{ $json.workflow.name }}\nFailed node: {{ $json.execution.lastNodeExecuted }}\nError: {{ $json.execution.error.message }}\nExecution: {{ $json.execution.url }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "88f494d6-e9c3-415b-b1ae-7dfeee7143e4",
+      "name": "Format Error Alert",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        -208,
+        976
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "mtanveerdev.33@gmail.com",
+        "subject": "SharkFlow workflow error",
+        "emailType": "text",
+        "message": "={{ $json.message }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "ae6afb02-2e1f-40d0-9b32-defc1c416220",
+      "name": "Send Error Alert",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        16,
+        976
+      ],
+      "webhookId": "0f3c8690-1592-455d-9dec-8d8ae4367c46",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "5ku2XVwirQvJVZbr",
+          "name": "Gmail account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "numberInputs": 3,
+        "options": {}
+      },
+      "id": "bc685c1a-d697-4207-8970-574d9f1ceee0",
+      "name": "Merge Agent Verdicts",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.3,
+      "position": [
+        1040,
+        -208
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const v = $('Validate and Normalize').item.json;\nconst j = $json;\nconst parse = (s) => { try { return s ? JSON.parse(s) : null; } catch (e) { return null; } };\nconst f = parse(j.fundingResult);\nconst t = parse(j.technicalResult);\nconst m = parse(j.marketingResult);\nconst failed = [];\nconst ok = (res, key, err) => { const s = res ? Number(res[key]) : NaN; return !!res && !err && Number.isFinite(s) && s >= 0 && s <= 100; };\nif (!ok(f, 'fundingScore', j.fundingError)) failed.push('Funding Agent');\nif (!ok(t, 'technicalScore', j.technicalError)) failed.push('Senior Developer Agent');\nif (!ok(m, 'marketingScore', j.marketingError)) failed.push('Marketing Agent');\nconst complete = failed.length === 0;\nconst weighted = complete ? Math.round((0.35 * Number(f.fundingScore) + 0.30 * Number(t.technicalScore) + 0.35 * Number(m.marketingScore)) * 10) / 10 : null;\nreturn { json: { rowNumber: v.rowNumber, projectId: v.projectId, businessName: v.businessName, startupBrief: v.startupBrief, funding: f, technical: t, marketing: m, fundingScore: f ? f.fundingScore : null, technicalScore: t ? t.technicalScore : null, marketingScore: m ? m.marketingScore : null, complete: complete, failedAgents: failed, weightedScore: weighted } };"
+      },
+      "id": "a7d225aa-541c-411a-be0d-1c917a7f6477",
+      "name": "Combine and Check Completeness",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1264,
+        -192
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.complete }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              },
+              "rightValue": ""
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "d7cbf17e-70c3-4c89-ae8c-0f1a3c1dcee3",
+      "name": "All Three Agents Succeeded?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1488,
+        -192
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Startup submission:\n{{ $json.startupBrief }}\n\nFUNDING AGENT OUTPUT:\n{{ JSON.stringify($json.funding) }}\n\nSENIOR DEVELOPER AGENT OUTPUT:\n{{ JSON.stringify($json.technical) }}\n\nMARKETING AGENT OUTPUT:\n{{ JSON.stringify($json.marketing) }}\n\nAgent scores - Funding: {{ $json.fundingScore }}, Technical: {{ $json.technicalScore }}, Marketing: {{ $json.marketingScore }}.\nWeighted final score (35% funding, 30% technical, 35% marketing): {{ $json.weightedScore }}.",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "You are the Chief Investment Committee / Final Shark Evaluator. You receive the submission and three independent specialist evaluations.\nTasks: analyze all three; compare their scores; identify disagreements; confirm the combined score (use the provided weighted score - Funding 35%, Technical 30%, Marketing 35% - as finalScore); highlight biggest strengths and risks; write an executive summary; write short, intelligent, humorous roast lines (professional, never cruel); recommend exactly one decision: FUNDING, OFFER or REJECTION.\nDecision guidance: FUNDING = strong across all areas and a funding amount is justified by actual data. OFFER = real potential but needs improvements or revised terms. REJECTION = not currently suitable. A high score alone must NEVER override serious financial, legal, technical or market risks - set criticalRiskFlag=true and downgrade the decision when such risks exist.\nYou must fill ALL THREE blocks (funding, offer, rejection) concisely so downstream routing always has content; the block matching your decision must be fully detailed.\nSTRICT RULES: Never invent financial data or market statistics. Amounts are AI-generated ESTIMATES, not investment commitments. Use amountPKR=0 and amountJustified=false when an amount cannot be responsibly estimated (for the offer block, explain why in noAmountExplanation). equityPercent=0 when not applicable. Base any amount only on the provided data and the Funding Agent output."
+        }
+      },
+      "id": "3ed15b6c-bcaa-41ce-8dd3-512208c25bf1",
+      "name": "Final Shark Evaluator",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        1824,
+        -368
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "model": "meta-llama/llama-prompt-guard-2-86m",
+        "options": {
+          "temperature": 0.4
+        }
+      },
+      "id": "bc58c34c-8882-41b7-bc39-e2393f50e5b8",
+      "name": "Final Shark Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+      "typeVersion": 1,
+      "position": [
+        1808,
+        -128
+      ],
+      "credentials": {
+        "groqApi": {
+          "id": "Z64f8qmAER42JWHk",
+          "name": "Groq account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\"decision\":\"OFFER\",\"finalScore\":62,\"overallVerdict\":\"text\",\"executiveSummary\":\"text\",\"scoreComparison\":\"text\",\"disagreements\":[\"text\"],\"bestStrengths\":[\"text\"],\"biggestRisks\":[\"text\"],\"finalRoastLines\":[\"text\"],\"keyImprovements\":[\"text\"],\"criticalRiskFlag\":false,\"decisionReasoning\":\"text\",\"funding\":{\"amountPKR\":0,\"amountJustified\":false,\"equityPercent\":0,\"justification\":\"text\",\"useOfFunds\":[\"text\"],\"investorConditions\":[\"text\"],\"roast\":\"text\"},\"offer\":{\"amountPKR\":0,\"amountJustified\":false,\"equityPercent\":0,\"noAmountExplanation\":\"text\",\"conditions\":[\"text\"],\"negotiationPoints\":[\"text\"],\"reasons\":[\"text\"],\"requiredImprovements\":[\"text\"],\"roast\":\"text\"},\"rejection\":{\"reason\":\"text\",\"majorWeaknesses\":[\"text\"],\"financialConcerns\":[\"text\"],\"technicalConcerns\":[\"text\"],\"marketConcerns\":[\"text\"],\"roast\":\"text\",\"reconsiderationRecommendations\":[\"text\"]}}"
+      },
+      "id": "bbaee564-ce02-4990-9954-d25496babd1e",
+      "name": "Final Evaluation Parser",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        1968,
+        -128
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const c = $('Combine and Check Completeness').item.json;\nconst r = $json.output;\nconst NL = String.fromCharCode(10);\nconst clean = (s) => String(s === undefined || s === null ? '' : s).replace(/[<>]/g, '').replace(/&/g, 'and');\nconst list = (a) => Array.isArray(a) ? a.map(x => '- ' + clean(x)).join(NL) : '';\nconst fmt = (n) => Number(n).toLocaleString('en-US');\nconst scores = [Number(c.fundingScore), Number(c.technicalScore), Number(c.marketingScore)];\nconst finalScore = c.weightedScore;\nconst minScore = Math.min.apply(null, scores);\nconst rank = { REJECTION: 0, OFFER: 1, FUNDING: 2 };\nconst names = ['REJECTION', 'OFFER', 'FUNDING'];\nlet agentRank = rank[String(r.decision).toUpperCase()];\nif (agentRank === undefined) agentRank = 0;\nlet cap = 2;\nconst notes = [];\nif (finalScore < 45 || minScore < 25) { cap = 0; notes.push('Capped to REJECTION: final score below 45 or an individual score below 25'); }\nelse if (finalScore < 70 || minScore < 45) { cap = 1; notes.push('Capped to OFFER: funding requires final score of 70+ and no individual score below 45'); }\nconst critical = r.criticalRiskFlag === true || (c.technical && c.technical.criticalRisk === true) || (c.marketing && c.marketing.criticalRisk === true);\nif (critical && cap > 1) { cap = 1; notes.push('Capped to OFFER: a critical risk was flagged'); }\nconst decision = names[Math.min(agentRank, cap)];\nconst amt = (b) => (b && b.amountJustified === true && Number(b.amountPKR) > 0) ? ('PKR ' + fmt(b.amountPKR) + ' (AI-generated estimate, not a commitment)') : 'Not estimated - insufficient data to justify a figure';\nconst eqt = (b) => (b && Number(b.equityPercent) > 0) ? (b.equityPercent + '% (AI-generated suggestion)') : 'Not applicable / not determined';\nconst fb = r.funding || {};\nconst ob = r.offer || {};\nconst rb = r.rejection || {};\nif (decision === 'REJECTION' && !rb.reason) { rb.reason = notes.join('; ') + '. ' + String(r.executiveSummary || ''); rb.majorWeaknesses = r.biggestRisks; rb.reconsiderationRecommendations = r.keyImprovements; }\nif (decision === 'OFFER' && (!Array.isArray(ob.reasons) || ob.reasons.length === 0)) { ob.reasons = r.bestStrengths; ob.conditions = ob.conditions || r.keyImprovements; ob.requiredImprovements = ob.requiredImprovements || r.keyImprovements; }\nconst active = decision === 'FUNDING' ? fb : (decision === 'OFFER' ? ob : null);\nconst reason = decision === 'FUNDING' ? fb.justification : (decision === 'OFFER' ? (Array.isArray(ob.reasons) ? ob.reasons.join(' ') : '') : rb.reason);\nconst roast = Array.isArray(r.finalRoastLines) ? r.finalRoastLines.map(clean).join(' ') : '';\nreturn { json: {\n  rowNumber: c.rowNumber, projectId: c.projectId, businessName: clean(c.businessName),\n  decision: decision, agentRecommendedDecision: String(r.decision), guardrailNote: notes.join('; '),\n  finalScore: finalScore, fundingScore: c.fundingScore, technicalScore: c.technicalScore, marketingScore: c.marketingScore,\n  verdict: clean(r.overallVerdict), executiveSummary: clean(r.executiveSummary),\n  investorReason: clean(c.funding.investorReasoning),\n  technicalSummary: clean(c.technical.architectureAssessment), marketingSummary: clean(c.marketing.marketPotential),\n  roastText: roast,\n  amountText: active ? amt(active) : 'N/A', equityText: active ? eqt(active) : 'N/A',\n  fundingJustification: clean(fb.justification), useOfFundsText: list(fb.useOfFunds), investorConditionsText: list(fb.investorConditions), fundingRoast: clean(fb.roast),\n  offerConditionsText: list(ob.conditions), negotiationText: list(ob.negotiationPoints), offerReasonsText: list(ob.reasons), requiredImprovementsText: list(ob.requiredImprovements), offerRoast: clean(ob.roast), noAmountExplanation: clean(ob.noAmountExplanation),\n  rejectionReason: clean(rb.reason), weaknessesText: list(rb.majorWeaknesses), financialConcernsText: list(rb.financialConcerns), technicalConcernsText: list(rb.technicalConcerns), marketConcernsText: list(rb.marketConcerns), rejectionRoast: clean(rb.roast), reconsiderText: list(rb.reconsiderationRecommendations),\n  strengthsText: list(r.bestStrengths), risksText: list(r.biggestRisks), improvementsText: list(r.keyImprovements),\n  evaluationSummary: clean(r.executiveSummary), decisionReason: clean(reason)\n} };"
+      },
+      "id": "62a71d52-a942-4ca7-b6a5-93c6e1220b6b",
+      "name": "Apply Decision Guardrails",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2176,
+        -368
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "combinator": "and",
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.decision }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "FUNDING"
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "FUNDING"
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.decision }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "OFFER"
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "OFFER"
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.decision }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "REJECTION"
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "REJECTION"
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra",
+          "renameFallbackOutput": "Unknown"
+        }
+      },
+      "id": "526868a4-1ffe-4394-a09f-84972bb49769",
+      "name": "Decision Engine",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.5,
+      "position": [
+        2400,
+        -400
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "fr1",
+              "name": "message",
+              "type": "string",
+              "value": "=SOFOTONIC AI SHARKFLOW\n\nDECISION: FUNDING\n\nStartup Name: {{ $json.businessName }}\n\nFinal Score: {{ $json.finalScore }}/100\n\nRecommended Funding: {{ $json.amountText }}\n\nSuggested Equity: {{ $json.equityText }}\n\nInvestor Reason: {{ $json.investorReason }}\n\nFunding Justification: {{ $json.fundingJustification }}\n\nExpected Use of Funds:\n{{ $json.useOfFundsText }}\n\nInvestor Conditions:\n{{ $json.investorConditionsText }}\n\nTechnical Assessment: {{ $json.technicalSummary }}\n\nMarketing Assessment: {{ $json.marketingSummary }}\n\nFinal Roast: {{ $json.fundingRoast }} {{ $json.roastText }}\n\nNote: AI-generated recommendation, not an actual investment commitment."
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "4eb8de51-b95c-490e-b384-373d8a710170",
+      "name": "Funding Report",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        2624,
+        -560
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "dc6c7d59-3a59-498e-b8c5-d09062e8dcf7",
+      "name": "Report Ready",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        2848,
+        -368
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "n2",
+              "name": "enable_discord",
+              "type": "boolean",
+              "value": true
+            },
+            {
+              "id": "n4",
+              "name": "enable_email",
+              "type": "boolean",
+              "value": true
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "4f25441c-9eb6-48d4-8ad2-98a693ace5e6",
+      "name": "Notification Config",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        3184,
+        -320
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "mtnaveerdev.33@gmail.com",
+        "subject": "=SharkFlow: {{ $json.businessName }} - {{ $json.decision }} ({{ $json.finalScore }}/100)",
+        "emailType": "text",
+        "message": "={{ $json.message }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "27fb28c0-c210-4d9c-be84-18036e930a64",
+      "name": "Send Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        3408,
+        -320
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "webhookId": "af5bce2b-6a84-4db7-9136-742e0493cc4e",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "H4td3S1yv1SHymiy",
+          "name": "Gmail account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $('Notification Config').item.json.enable_discord }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              },
+              "rightValue": ""
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "4132eaad-434d-4090-b3da-caa68d63779f",
+      "name": "Discord Enabled?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        3632,
+        -320
+      ]
+    },
+    {
+      "parameters": {
+        "webhookUri": "https://discord.com/api/webhooks/1581741202594594951/kWR6OUoDJCGWMKGikCSmRr0eAHyUqMs1UK1o9zDaNiZIko2ZAVTaTzAY55IY1Rl78VMK",
+        "text": "={{ $('Notification Config').item.json.message.slice(0, 1990) }}",
+        "options": {}
+      },
+      "id": "35873f2f-a898-438c-8a05-b26f89e989ad",
+      "name": "Send Discord",
+      "type": "n8n-nodes-base.discord",
+      "typeVersion": 1,
+      "position": [
+        3856,
+        -384
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const cfg = $('Notification Config').item.json;\nconst st = (enabled, nodeName) => {\n  if (!enabled) return 'SKIPPED';\n  try {\n    const r = $(nodeName).item.json;\n    if (r.error) return 'FAILED: ' + String(r.error).slice(0, 80);\n    return 'SENT';\n  } catch (e) { return 'FAILED: no response'; }\n};\nconst status = 'Discord: ' + st(cfg.enable_discord, 'Send Discord') + ' | Email: ' + st(cfg.enable_email, 'Send Email');\nreturn { json: Object.assign({}, cfg, { notificationStatus: status }) };"
+      },
+      "id": "ff3bf4c8-75e7-46a7-8c3d-d41f7d3b2355",
+      "name": "Collect Notification Status",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4080,
+        -320
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1OEL3pzSjX9blU1NKThPKlFBy1-uTUbF0_foQxQBfwPo",
+          "mode": "list",
+          "cachedResultName": "Sofotonic SharkFlow AI",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1OEL3pzSjX9blU1NKThPKlFBy1-uTUbF0_foQxQBfwPo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 2054876862,
+          "mode": "list",
+          "cachedResultName": "Result",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1OEL3pzSjX9blU1NKThPKlFBy1-uTUbF0_foQxQBfwPo/edit#gid=2054876862"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "rowNumber",
+              "displayName": "rowNumber",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "projectId",
+              "displayName": "projectId",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "businessName",
+              "displayName": "businessName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "decision",
+              "displayName": "decision",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "agentRecommendedDecision",
+              "displayName": "agentRecommendedDecision",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "guardrailNote",
+              "displayName": "guardrailNote",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "finalScore",
+              "displayName": "finalScore",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "fundingScore",
+              "displayName": "fundingScore",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "technicalScore",
+              "displayName": "technicalScore",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "marketingScore",
+              "displayName": "marketingScore",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "verdict",
+              "displayName": "verdict",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "executiveSummary",
+              "displayName": "executiveSummary",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "investorReason",
+              "displayName": "investorReason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "technicalSummary",
+              "displayName": "technicalSummary",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "marketingSummary",
+              "displayName": "marketingSummary",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "roastText",
+              "displayName": "roastText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "amountText",
+              "displayName": "amountText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "equityText",
+              "displayName": "equityText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "fundingJustification",
+              "displayName": "fundingJustification",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "useOfFundsText",
+              "displayName": "useOfFundsText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "investorConditionsText",
+              "displayName": "investorConditionsText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "fundingRoast",
+              "displayName": "fundingRoast",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "offerConditionsText",
+              "displayName": "offerConditionsText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "negotiationText",
+              "displayName": "negotiationText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "offerReasonsText",
+              "displayName": "offerReasonsText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "requiredImprovementsText",
+              "displayName": "requiredImprovementsText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "offerRoast",
+              "displayName": "offerRoast",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "noAmountExplanation",
+              "displayName": "noAmountExplanation",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "rejectionReason",
+              "displayName": "rejectionReason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "weaknessesText",
+              "displayName": "weaknessesText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "financialConcernsText",
+              "displayName": "financialConcernsText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "technicalConcernsText",
+              "displayName": "technicalConcernsText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "marketConcernsText",
+              "displayName": "marketConcernsText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "rejectionRoast",
+              "displayName": "rejectionRoast",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "reconsiderText",
+              "displayName": "reconsiderText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "strengthsText",
+              "displayName": "strengthsText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "risksText",
+              "displayName": "risksText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "improvementsText",
+              "displayName": "improvementsText",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "evaluationSummary",
+              "displayName": "evaluationSummary",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "decisionReason",
+              "displayName": "decisionReason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "message",
+              "displayName": "message",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "enable_discord",
+              "displayName": "enable_discord",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "enable_email",
+              "displayName": "enable_email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "notificationStatus",
+              "displayName": "notificationStatus",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "7f6643dd-bfe9-4ca8-bc2c-91028d51676a",
+      "name": "Update Results in Sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        4304,
+        -320
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "9OgKhgb3e00rekKF",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "or1",
+              "name": "message",
+              "type": "string",
+              "value": "=SOFOTONIC AI SHARKFLOW\n\nDECISION: OFFER\n\nStartup Name: {{ $json.businessName }}\n\nFinal Score: {{ $json.finalScore }}/100\n\nProposed Offer: {{ $json.amountText }}{{ $json.noAmountExplanation ? \" - \" + $json.noAmountExplanation : \"\" }}\n\nSuggested Equity: {{ $json.equityText }}\n\nOffer Conditions:\n{{ $json.offerConditionsText }}\n\nNegotiation Points:\n{{ $json.negotiationText }}\n\nReason:\n{{ $json.offerReasonsText }}\n\nRequired Improvements:\n{{ $json.requiredImprovementsText }}\n\nFinal Roast: {{ $json.offerRoast }} {{ $json.roastText }}\n\nNote: AI-generated recommendation, not an actual investment commitment."
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "bc88026d-0d47-4f7b-a52d-72338f4fe6ba",
+      "name": "Offer Report",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        2624,
+        -368
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "rj1",
+              "name": "message",
+              "type": "string",
+              "value": "=SOFOTONIC AI SHARKFLOW\n\nDECISION: REJECTION\n\nStartup Name: {{ $json.businessName }}\n\nFinal Score: {{ $json.finalScore }}/100\n\nRejection Reason: {{ $json.rejectionReason }}\n\nMajor Weaknesses:\n{{ $json.weaknessesText }}\n\nFinancial Concerns:\n{{ $json.financialConcernsText }}\n\nTechnical Concerns:\n{{ $json.technicalConcernsText }}\n\nMarket Concerns:\n{{ $json.marketConcernsText }}\n\nImprovement Suggestions:\n{{ $json.reconsiderText }}\n\nFinal Roast: {{ $json.rejectionRoast }} {{ $json.roastText }}"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "d385b127-19e8-4b16-9ea1-3a8e06cebca1",
+      "name": "Rejection Report",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        2624,
+        -176
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "1VGwe5Cfzu3u7ZIAT0gvIrtfsgmfUeH2YAx5q93JX9oc"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Results"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Name": "={{ $json.businessName }}",
+            "Decision": "INCOMPLETE",
+            "Reason": "One or more AI agents failed to produce a valid result. Re-run this row.",
+            "Time": "={{ $now.toISO() }}"
+          },
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Decision",
+              "displayName": "Decision",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Reason",
+              "displayName": "Reason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Time",
+              "displayName": "Time",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "423666f3-200e-41af-a187-ac9d6588b059",
+      "name": "Mark Evaluation Incomplete",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        2336,
+        144
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "9OgKhgb3e00rekKF",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Startup Submission": {
+      "main": [
+        [
+          {
+            "node": "Save Idea to Sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save Idea to Sheet": {
+      "main": [
+        [
+          {
+            "node": "Validate and Normalize",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate and Normalize": {
+      "main": [
+        [
+          {
+            "node": "Is Valid and Unique?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is Valid and Unique?": {
+      "main": [
+        [
+          {
+            "node": "Funding and Investor Agent",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Senior Developer Agent",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Marketing and Market Research Agent",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Mark Invalid or Duplicate Row",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Funding and Investor Agent": {
+      "main": [
+        [
+          {
+            "node": "Tag Funding Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Funding Agent Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Funding and Investor Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Funding Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Funding and Investor Agent",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tag Funding Result": {
+      "main": [
+        [
+          {
+            "node": "Merge Agent Verdicts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Senior Developer Agent": {
+      "main": [
+        [
+          {
+            "node": "Tag Technical Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Developer Agent Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Senior Developer Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Developer Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Senior Developer Agent",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tag Technical Result": {
+      "main": [
+        [
+          {
+            "node": "Merge Agent Verdicts",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Marketing and Market Research Agent": {
+      "main": [
+        [
+          {
+            "node": "Tag Marketing Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Marketing Agent Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Marketing and Market Research Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Marketing Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Marketing and Market Research Agent",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tag Marketing Result": {
+      "main": [
+        [
+          {
+            "node": "Merge Agent Verdicts",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Workflow Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Format Error Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Error Alert": {
+      "main": [
+        [
+          {
+            "node": "Send Error Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge Agent Verdicts": {
+      "main": [
+        [
+          {
+            "node": "Combine and Check Completeness",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Combine and Check Completeness": {
+      "main": [
+        [
+          {
+            "node": "All Three Agents Succeeded?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "All Three Agents Succeeded?": {
+      "main": [
+        [
+          {
+            "node": "Final Shark Evaluator",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Mark Evaluation Incomplete",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Final Shark Evaluator": {
+      "main": [
+        [
+          {
+            "node": "Apply Decision Guardrails",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Final Shark Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Final Shark Evaluator",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Final Evaluation Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Final Shark Evaluator",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Apply Decision Guardrails": {
+      "main": [
+        [
+          {
+            "node": "Decision Engine",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Decision Engine": {
+      "main": [
+        [
+          {
+            "node": "Funding Report",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Offer Report",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Rejection Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Funding Report": {
+      "main": [
+        [
+          {
+            "node": "Report Ready",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Report Ready": {
+      "main": [
+        [
+          {
+            "node": "Notification Config",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Notification Config": {
+      "main": [
+        [
+          {
+            "node": "Send Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Email": {
+      "main": [
+        [
+          {
+            "node": "Discord Enabled?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Discord Enabled?": {
+      "main": [
+        [
+          {
+            "node": "Send Discord",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Collect Notification Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Discord": {
+      "main": [
+        [
+          {
+            "node": "Collect Notification Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Collect Notification Status": {
+      "main": [
+        [
+          {
+            "node": "Update Results in Sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Offer Report": {
+      "main": [
+        [
+          {
+            "node": "Report Ready",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rejection Report": {
+      "main": [
+        [
+          {
+            "node": "Report Ready",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "df2ee4fc-5f06-4ce6-9b0d-62e6f03f6414",
+  "meta": {
+    "instanceId": "daa94c011da317fa35b59836f174cae8b81e0f7c5d3f4b5a16514cb306280425"
+  },
+  "nodeGroups": [
+    {
+      "id": "5064b953-b8ea-4126-833e-012747766d9b",
+      "name": "Validation and parallel AI evaluation",
+      "nodeIds": [
+        "5d1a6c3e-8a52-4a8e-9e0f-7a0c2f1b9d11",
+        "0ca29f6b-b035-4baa-b5c2-c634f45bdc04",
+        "cf9ec621-78d5-4900-baf6-7f6190d7b7b7",
+        "3a5f63d6-4e2c-4b73-b718-891081d26c2f",
+        "59497425-8bef-4e65-82ef-2c10e4c0535f",
+        "e708e8ee-0950-4e2f-b92b-9fed3f7eeb56",
+        "12419359-c7f3-42d3-9f42-ecccbdf9232f",
+        "f3d68f9c-2c87-43e0-a1b0-0472bdcb671d",
+        "7c9cbc26-a4be-4595-9e88-4a527819208d",
+        "14d279e7-faad-4e0c-a47f-9f5cf8398494",
+        "0167e1c3-d8f9-4057-8f46-f8860d4a9da1",
+        "0aa8040a-f425-458a-8303-28a28d57b12f",
+        "76408047-c1c7-4a4e-a2d1-1f89224da2ef",
+        "b1ba592d-4d0f-4450-bf36-8acccfaefb3a",
+        "a4ca248b-fd41-47d5-903b-e40e674b9d30",
+        "f8684c1e-aa24-4041-88b5-932de0719716",
+        "bc685c1a-d697-4207-8970-574d9f1ceee0",
+        "a7d225aa-541c-411a-be0d-1c917a7f6477",
+        "d7cbf17e-70c3-4c89-ae8c-0f1a3c1dcee3"
+      ],
+      "description": "Validates the submission, runs the Funding, Developer and Marketing agents in parallel, then verifies all three results and computes the weighted"
+    },
+    {
+      "id": "3fb47028-d30e-45e3-881d-fd6f9f12744c",
+      "name": "Final verdict and decision reports",
+      "nodeIds": [
+        "3ed15b6c-bcaa-41ce-8dd3-512208c25bf1",
+        "bc58c34c-8882-41b7-bc39-e2393f50e5b8",
+        "bbaee564-ce02-4990-9954-d25496babd1e",
+        "62a71d52-a942-4ca7-b6a5-93c6e1220b6b",
+        "526868a4-1ffe-4394-a09f-84972bb49769",
+        "4eb8de51-b95c-490e-b384-373d8a710170",
+        "bc88026d-0d47-4f7b-a52d-72338f4fe6ba",
+        "d385b127-19e8-4b16-9ea1-3a8e06cebca1",
+        "dc6c7d59-3a59-498e-b8c5-d09062e8dcf7"
+      ],
+      "description": "Committee agent decides, guardrails cap risky scores, and the Switch builds the Funding, Offer or Rejection report"
+    },
+    {
+      "id": "edfbb259-4528-4652-9bf5-4ed332c7ea20",
+      "name": "Notifications and sheet update",
+      "nodeIds": [
+        "4f25441c-9eb6-48d4-8ad2-98a693ace5e6",
+        "27fb28c0-c210-4d9c-be84-18036e930a64",
+        "4132eaad-434d-4090-b3da-caa68d63779f",
+        "35873f2f-a898-438c-8a05-b26f89e989ad",
+        "ff3bf4c8-75e7-46a7-8c3d-d41f7d3b2355",
+        "7f6643dd-bfe9-4ca8-bc2c-91028d51676a"
+      ],
+      "description": "Sends the report to each enabled channel, then writes results back to the sheet row"
+    },
+    {
+      "id": "758faf7e-6d18-49c3-9505-445ca14a4222",
+      "name": "Error handling",
+      "nodeIds": [
+        "88f494d6-e9c3-415b-b1ae-7dfeee7143e4",
+        "ae6afb02-2e1f-40d0-9b32-defc1c416220"
+      ],
+      "description": "Emails the admin whenever the workflow fails"
+    }
+  ],
+  "id": "SVTZmQ6yXaXJqn3h",
+  "tags": []
+}
